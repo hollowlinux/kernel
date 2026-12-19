@@ -13,4 +13,4 @@ module signing key at `files/hollow-signing.pem` (the real key is private and no
 
 ## License
 
-GPL-2.0, same as the Linux kernel. See `LICENSE`.
+GPL-2.0, same as the Linux kernel. See `COPYING` and `LICENSES/`.
