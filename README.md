@@ -10,3 +10,7 @@ Hollow's kernel is upstream Linux **v6.18.62** (stable tree, git.kernel.org) plu
 
 Build: drop this folder into a void-packages checkout as `srcpkgs/linux6.18-hollow`, then provide your own
 module signing key at `files/hollow-signing.pem` (the real key is private and not published), and run `./xbps-src pkg linux6.18-hollow`.
+
+## License
+
+GPL-2.0, same as the Linux kernel. See `LICENSE`.
